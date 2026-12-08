@@ -16,6 +16,10 @@ All notable changes to this project will be documented in this file. See
   `serialize-javascript`, `websocket-driver`) to address security advisories, and remove the
   redundant `tsup.esbuild` override.
   ([#17](https://github.com/loveluthien/docusaurus-plugin-typedoc-api/pull/17))
+- Remove unused legacy `lerna` and `@moonrepo/dev` development dependencies, `lerna.json`, the
+  `release` script, and obsolete `lerna`/`nx` overrides to eliminate transitive `tar` security
+  vulnerabilities.
+  ([#18](https://github.com/loveluthien/docusaurus-plugin-typedoc-api/pull/18))
 
 ## 4.6.4 - 2026-10-12
 
