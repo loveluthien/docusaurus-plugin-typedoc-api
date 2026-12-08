@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 0.7.2 - 2026-12-08
+
+#### 📦 Dependencies
+
+- Update website dependencies (`@docusaurus/*` to `^3.10.2`, `react` and `react-dom` to `^19.3.1`,
+  `@types/react` to `^19.3.3`, and `@types/react-dom` to `^19.3.0`).
+  ([#17](https://github.com/loveluthien/docusaurus-plugin-typedoc-api/pull/17))
+
+**Note:** Version bump only for package website
+
 ## 0.7.1 - 2026-08-17
 
 #### 🚀 Updates
