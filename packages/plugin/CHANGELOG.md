@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 4.6.5 - 2026-12-08
+
+#### 📦 Dependencies
+
+- Update workspace dependencies (`@docusaurus/*` to `^3.10.2`, `marked` to `^18.4.1`, `react` to
+  `^19.3.1`, `eslint` to `^10.16.0`, `typescript-eslint` to `^8.75.0`, `prettier` to `^3.10.2`,
+  `lerna` to `^10.1.3`, `tsup` to `^9.0.0`, and `packageManager` to `npm@11.20.0`).
+  ([#17](https://github.com/loveluthien/docusaurus-plugin-typedoc-api/pull/17))
+- Update workspace lockfile and dependency `overrides` (`@docusaurus/core.tinypool`,
+  `lerna.minimatch`, `lerna.npm-packlist`, `nx.minimatch`, `nx.undici`, `postcss-selector-parser`,
+  `serialize-javascript`, `websocket-driver`) to address security advisories, and remove the
+  redundant `tsup.esbuild` override.
+  ([#17](https://github.com/loveluthien/docusaurus-plugin-typedoc-api/pull/17))
+
 ## 4.6.4 - 2026-10-12
 
 #### 📦 Dependencies
